@@ -1,0 +1,58 @@
+#include<stdio.h>
+
+int main() {
+    int rows;
+    printf("Enter rows:");
+    scanf("%d",&rows);
+
+    int columns;
+    printf("Enter columns:");
+    scanf("%d",&columns);
+
+    for(int i=1;i<=rows;i++){
+        for(int j=1;j<=columns;j++){
+
+            if(i==j || i+j==rows+1){
+                printf("*");
+            }
+
+            else{
+                printf(" ");
+            }
+
+           
+        }
+
+         printf("\n");
+    }
+    return 0;
+}
+
+
+// #include<stdio.h>
+
+// int main() {
+//     int n;
+//     printf("Enter n:");
+//     scanf("%d",&n);
+
+   
+
+//     for(int i=1;i<=n;i++){
+//         for(int j=1;j<=n;j++){
+
+//             if(i==j || i+j==n+1){
+//                 printf("*");
+//             }
+
+//             else{
+//                 printf(" ");
+//             }
+
+           
+//         }
+
+//          printf("\n");
+//     }
+//     return 0;
+// }
